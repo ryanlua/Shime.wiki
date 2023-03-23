@@ -1,1 +1,1 @@
-Welcome to the ShimmerClass wiki!
+Welcome to the Shime wiki!

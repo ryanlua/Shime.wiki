@@ -1,7 +1,3 @@
-# Shime
-
-Shimmer is a class required from the Shime module that allows you to easily create a shimmer effect on any GuiObject. It behaves similarly to CoreGui's Shimmer module.
-
 ## Summary
 
 ### Constructors

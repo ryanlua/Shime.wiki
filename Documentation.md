@@ -1,3 +1,7 @@
+# Doumentation
+
+Documentation for the Shime module. Shime is a class that allows you to create a shimmer effect on any GuiObject on Roblox. Based off of Roblox's Shimmer module from CoreGui.
+
 ## Summary
 
 ### Constructors
@@ -22,15 +26,15 @@
 
 | Stop(): `void` |
 | :--- |
-| The Stop function halts `Shimmer`. If [`Shimmer:Play()`](#play-void) is called again the `Shimmer` will resume interpolating towards their destination but take the full length of the time to do so. |
+| The Stop function halts `Shimmer`. If [`Shimmer:Play()`](#play) is called again the `Shimmer` will resume interpolating towards their destination but take the full length of the time to do so. |
 
 | Pause(): `void` |
 | :--- |
-| The Pause function halts `Shimmer`. If you call [`Shimmer:Play()`](#play-void) again, the shimmer resumes playback from the moment it was paused. |
+| The Pause function halts `Shimmer`. If you call [`Shimmer:Play()`](#play) again, the shimmer resumes playback from the moment it was paused. |
 
 | Play(): `void` |
 | :--- |
-The Play function starts `Shimmer`. Note that if a shimmer has already begun calling Play will have no effect unless the shimmer has finished or has been stopped (either by [`Shimmer:Stop()`](#stop-void) or [`Shimmer:Pause()`](#pause-void)). |
+The Play function starts `Shimmer`. Note that if a shimmer has already begun calling Play will have no effect unless the shimmer has finished or has been stopped (either by [`Shimmer:Stop()`](#stop) or [`Shimmer:Pause()`](#pause)). |
 
 ## Constructors
 
@@ -52,15 +56,13 @@ Creates a new `Shimmer` from the provided parameters.
 
 ## Properties
 
-### IsCompleted <sub>[boolean](https://create.roblox.com/docs/scripting/luau/booleans)</sub>
-
-<kbd>HIDDEN</kbd> <kbd>READ ONLY</kbd> <kbd>NOT REPLICATED</kbd> <kbd>READ PARALLEL</kbd>
+### IsCompleted
 
 This read-only property will return true when the `Shimmer` has completed.
 
-This property can only be true when [`Shimmer.IsPlaying`](#isplaying-boolean) is false.
+This property can only be true when [`Shimmer.IsPlaying`](#isplaying) is false.
 
-As IsCompleted is read only it can not be used to stop the Shimmer, [`Shimmer.Stop()`](#stop-void) must be used instead.
+As IsCompleted is read only it can not be used to stop the Shimmer, [`Shimmer.Stop()`](#stop) must be used instead.
 
 #### Code Samples
 
@@ -91,15 +93,13 @@ while true do
 end
 ```
 
-### IsPaused <sub>[boolean](https://create.roblox.com/docs/scripting/luau/booleans)</sub>
-
-<kbd>HIDDEN</kbd> <kbd>READ ONLY</kbd> <kbd>NOT REPLICATED</kbd> <kbd>READ PARALLEL</kbd>
+### IsPaused
 
 This read-only property will return true when the `Shimmer` is not playing.
 
-This property can only be true when [`Shimmer.IsPlaying`](#isplaying-boolean) is false.
+This property can only be true when [`Shimmer.IsPlaying`](#isplaying) is false.
 
-As IsPaused is read only it can not be used to pause the Shimmer, [`Shimmer.Pause()`](#pause-void) must be used instead.
+As IsPaused is read only it can not be used to pause the Shimmer, [`Shimmer.Pause()`](#pause) must be used instead.
 
 #### Code Samples
 
@@ -130,15 +130,13 @@ while true do
 end
 ```
 
-### IsPlaying <sub>[boolean](https://create.roblox.com/docs/scripting/luau/booleans)</sub>
-
-<kbd>HIDDEN</kbd> <kbd>READ ONLY</kbd> <kbd>NOT REPLICATED</kbd> <kbd>READ PARALLEL</kbd>
+### IsPlaying
 
 This read-only property will return true when the `Shimmer` is playing.
 
-This property can only be true when [`Shimmer.IsPaused`](#ispaused-boolean) is false.
+This property can only be true when [`Shimmer.IsPaused`](#ispaused) is false.
 
-As IsPlaying is read only it can not be used to play the Shimmer, [`Shimmer.Play()`](#play-void) must be used instead.
+As IsPlaying is read only it can not be used to play the Shimmer, [`Shimmer.Play()`](#play) must be used instead.
 
 #### Code Samples
 
@@ -171,42 +169,9 @@ end
 
 ## Methods
 
-### Stop <sub>void</sub>
+### Stop
 
-Stops the `Shimmer`. Sets [`Shimmer.IsPlaying`](#isplaying-boolean) to false.
-
-#### Returns
-
-```lua
-void
-```
-
-#### Code Samples
-
-This sample gives a simple demonstration of what each of the Shimmer functions (Shimmer.Play, Shimmer.Stop and Shimmer.Pause).
-
-```lua
--- Require the Shime module
-local Shime = require(script.Parent.Shime)
-
--- Create a new Shimmer and play it
-local shimmer = Shime.new(script.Parent)
-shimmer:Play()
-
--- Pause the Shimmer when the mouse enters the GuiObject
-script.Parent.MouseEnter:Connect(function()
-	shimmer:Pause()
-end)
-
--- Stop the Shimmer when the mouse leaves the GuiObject
-script.Parent.MouseButton1Click:Connect(function()
-	shimmer:Stop()
-end)
-```
-
-### Pause <sub>void</sub>
-
-Pauses the `Shimmer`. Sets [`Shimmer.IsPlaying`](#isplaying-boolean) to false.
+Stops the `Shimmer`. Sets [`Shimmer.IsPlaying`](#isplaying) to false.
 
 #### Returns
 
@@ -237,9 +202,42 @@ script.Parent.MouseButton1Click:Connect(function()
 end)
 ```
 
-### Play <sub>void</sub>
+### Pause
 
-Plays the `Shimmer`. Sets [`Shimmer.IsPlaying`](#isplaying-boolean) to true.
+Pauses the `Shimmer`. Sets [`Shimmer.IsPlaying`](#isplaying) to false.
+
+#### Returns
+
+```lua
+void
+```
+
+#### Code Samples
+
+This sample gives a simple demonstration of what each of the Shimmer functions (Shimmer.Play, Shimmer.Stop and Shimmer.Pause).
+
+```lua
+-- Require the Shime module
+local Shime = require(script.Parent.Shime)
+
+-- Create a new Shimmer and play it
+local shimmer = Shime.new(script.Parent)
+shimmer:Play()
+
+-- Pause the Shimmer when the mouse enters the GuiObject
+script.Parent.MouseEnter:Connect(function()
+	shimmer:Pause()
+end)
+
+-- Stop the Shimmer when the mouse leaves the GuiObject
+script.Parent.MouseButton1Click:Connect(function()
+	shimmer:Stop()
+end)
+```
+
+### Play
+
+Plays the `Shimmer`. Sets [`Shimmer.IsPlaying`](#isplaying) to true.
 
 #### Returns
 

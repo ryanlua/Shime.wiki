@@ -1,5 +1,3 @@
-# Doumentation
-
 Documentation for the Shime module. Shime is a class that allows you to create a shimmer effect on any GuiObject on Roblox. Based off of Roblox's Shimmer module from CoreGui.
 
 ## Summary

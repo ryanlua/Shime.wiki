@@ -1,3 +1,3 @@
-# Shime
+# 🎉 Shime is now in closed beta!
 
-Shimmer is a class required from the Shime module that allows you to create a shimmer effect on any GuiObject easily. It behaves similarly to CoreGui's Shimmer module.
+Shime has officially entered closed beta and from a select group of people. Be aware that bugs are bound to be found. Documentation at this state is considered sufficient for usage and will improve over time.

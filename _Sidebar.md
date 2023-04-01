@@ -3,11 +3,13 @@
 Shimmer is a class required from the Shime module that allows you to easily create a shimmer effect on any GuiObject based off of CoreGui's Shimmer module.
 
 ## [Home](Home)
+
 * [What is Shime?](Home#what-is-shime)
 * [Why use Shime?](Home#why-use-shime)
 * [How to use Shime?](Home#how-to-use-shime)
 
 ## [Getting Started](Getting-Started)
+
 * [Installation](Getting-Started#installation)
   * [Require from Roblox](Getting-Started#require-from-roblox)
   * [Install from Roblox](Getting-Started#install-from-roblox)

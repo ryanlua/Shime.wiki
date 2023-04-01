@@ -70,7 +70,7 @@ A shimmer is created and played. Every 1 second the shimmer is paused then playe
 
 ```lua
 -- Require the Shime module
-local Shime = require(script.Parent.Shime)
+local Shime = require(12958292783)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -107,7 +107,7 @@ A shimmer is created and played. Every 1 second the shimmer is paused then playe
 
 ```lua
 -- Require the Shime module
-local Shime = require(script.Parent.Shime)
+local Shime = require(12958292783)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -144,7 +144,7 @@ A shimmer is created and played. Every 1 second the shimmer is paused then playe
 
 ```lua
 -- Require the Shime module
-local Shime = require(script.Parent.Shime)
+local Shime = require(12958292783)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -183,7 +183,7 @@ This sample gives a simple demonstration of what each of the Shimmer functions (
 
 ```lua
 -- Require the Shime module
-local Shime = require(script.Parent.Shime)
+local Shime = require(12958292783)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -216,7 +216,7 @@ This sample gives a simple demonstration of what each of the Shimmer functions (
 
 ```lua
 -- Require the Shime module
-local Shime = require(script.Parent.Shime)
+local Shime = require(12958292783)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -249,7 +249,7 @@ This sample gives a simple demonstration of what each of the Shimmer functions (
 
 ```lua
 -- Require the Shime module
-local Shime = require(script.Parent.Shime)
+local Shime = require(12958292783)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)

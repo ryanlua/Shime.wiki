@@ -1,25 +1,66 @@
+This page will cover installation and basic usage including code samples of Shime. For more information about Shime, you can read the [Documentation](Documentation).
 
 ## Installation
 
 Shime is simple and straightforward, you will need the require Shime's module script as a variable and then you can use constructors such as [`Shime.new()`](Documentation#new) to create a new Shimmer object. Below are two methods to install Shime.
 
-### Require from Roblox (Recommended)
+### Require from Roblox
+
+You can use Shime without installing it by requiring it from Roblox. This method will allow you to automatically update Shime when a new version is released. This is the recommended method to install Shime.
 
 1. Require the Shime module in your script like below when you want to use Shime.
 
 ```lua
-local Shime = require(1234567890)
+local Shime = require(12958292783)
 ```
 
-### Download from GitHub & Install in Studio
+### Install from Roblox
 
-> **Warning** This installation method will not allow for automatic updates including security updates. It is recommended to use the [Require from Roblox](#require-from-roblox-recommended) method. Only use this method if you are planning to use a modified version of Shime.
+> **Warning** This installation method will **not allow for automatic updates** including **security updates**. It is recommended to use the [Require from Roblox](#require-from-roblox) method. Only use this method if you are planning to **use a modified version of Shime**.
 
-1. Download the Shime module from [Releases](https://github.com/RyanLua/Shime/releases).
+1. Get the Shime module from the [Creator Marketplace](https://create.roblox.com/marketplace/asset/12958292783).
 
-2. Place the Shime module in [`ReplicatedStorage`](https://create.roblox.com/docs/reference/engine/classes/ReplicatedStorage).
+![CreatorMarketplace](https://user-images.githubusercontent.com/80087248/229268039-d930cc19-db3d-41af-a989-ba9adca83c98.png)
 
-3. Require the Shime module in your script like below when you want to use Shime.
+2. Open Roblox Studio and create a new place or open an existing place.
+
+3. Open or locate the [Toolbox](https://create.roblox.com/docs/studio/toolbox).
+
+![View Tab Toolbox](https://prod.docsiteassets.roblox.com/assets/studio/general/View-Tab-Toolbox.png)
+
+4. Open your [Inventory](https://create.roblox.com/docs/studio/toolbox#inventory) from the [Toolbox](https://create.roblox.com/docs/studio/toolbox).
+
+![Inventory Tab](https://prod.docsiteassets.roblox.com/assets/studio/toolbox/Inventory-Tab.png)
+
+5. Search for `Shimmer Module` created by `WinnersTakesAll` and click on it.
+
+![Toolbox](https://user-images.githubusercontent.com/80087248/229268044-e56e2daf-7fc3-4e22-816e-ea46604fef51.png)
+
+6. Insert `Shimmer Module` into the [Explorer](https://create.roblox.com/docs/studio/explorer) and drag into [ReplicatedStorage](https://create.roblox.com/docs/reference/engine/classes/ReplicatedStorage).
+
+![Explorer](https://user-images.githubusercontent.com/80087248/229268040-7044f5d9-356e-447b-b2bb-c39a6a999d75.png)
+
+### Install from GitHub
+
+> **Warning** This installation method will not allow for automatic updates including security updates. It is recommended to use the [Require from Roblox](#require-from-roblox) method. Only use this method if you are planning to use a modified version of Shime.
+
+You can install Shime from GitHub, this is intended if you want to use a modified version of Shime.
+
+1. Download the `Shime.rbxm` file from [Releases](https://github.com/RyanLua/Shime/releases).
+
+![GitHubRelease](https://user-images.githubusercontent.com/80087248/229268041-2718f70d-d904-46f6-af80-6d3fd6f5f9df.png)
+
+2. Open Roblox Studio and create a new place or open an existing place.
+
+3. Go to the [Explorer](https://create.roblox.com/docs/studio/explorer) and right click on [`ReplicatedStorage`](https://create.roblox.com/docs/reference/engine/classes/ReplicatedStorage) and click on `Insert from file...`.
+
+![InsertFromFile](https://user-images.githubusercontent.com/80087248/229268042-bd5baacd-aad9-44a3-b644-f7ce1970cadd.png)
+
+4. Select the `Shime.rbxm` you downloaded from GitHub and click `Open`.
+
+![UploadFile](https://user-images.githubusercontent.com/80087248/229268045-ecba2a1b-e0d1-44a0-b5cc-c4e653674cca.png)
+
+5. Require the Shime module in your script like below when you want to use Shime.
 
 ```lua
 local Shime = require(game.ReplicatedStorage.Shime)
@@ -37,7 +78,7 @@ To create a Shimmer, you need to create a new `Shimmer` object. You can do this 
 
 ```lua
 -- Require the Shime module
-local Shime = require(game.ReplicatedStorage.Shime)
+local Shime = require(12958292783)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -50,7 +91,7 @@ Shime allows you to create a Shimmer with a custom animation using the [`Shimmer
 
 ```lua
 -- Require the Shime module
-local Shime = require(game.ReplicatedStorage.Shime)
+local Shime = require(12958292783)
 
 local time = 1 -- Time for shimmer animation
 local style = Enum.EasingStyle.Linear -- Easing style for shimmer animation
@@ -70,7 +111,7 @@ To pause a Shimmer, you need to call the [`Shimmer.Pause()`](Documentation#pause
 
 ```lua
 -- Require the Shime module
-local Shime = require(game.ReplicatedStorage.Shime)
+local Shime = require(12958292783)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -93,7 +134,7 @@ Shimmer has a few properties that you can use to get information about the Shimm
 
 ```lua
 -- Require the Shime module
-local Shime = require(game.ReplicatedStorage.Shime)
+local Shime = require(12958292783)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)

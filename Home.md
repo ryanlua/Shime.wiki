@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/80087248/229268959-a3cb2881-3022-4acf-afc5-b6007e94ff3d.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/80087248/229268958-1d45c5fe-9759-4f21-af33-9b21b1e4e68e.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/80087248/229325555-9790c100-2244-456a-bf2f-3d83042c9407.png">
     <img src="https://user-images.githubusercontent.com/80087248/229268585-bc4ab425-809c-4a1e-a4c1-a693e861f455.png">
   </picture>
 </p>

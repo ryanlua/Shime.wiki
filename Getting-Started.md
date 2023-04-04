@@ -4,16 +4,6 @@ This page will cover installation and basic usage including code samples of Shim
 
 Shime is simple and straightforward, you will need the require Shime's module script as a variable and then you can use constructors such as [`Shime.new()`](Documentation#new) to create a new Shimmer object. Below are two methods to install Shime.
 
-### Require from Roblox
-
-You can use Shime without installing it by requiring it from Roblox. This method will allow you to automatically update Shime when a new version is released. This is the recommended method to install Shime.
-
-1. Require the Shime module in your script like below when you want to use Shime.
-
-```lua
-local Shime = require(12958292783)
-```
-
 ### Install from Roblox
 
 > **Warning** This installation method will **not allow for automatic updates** including **security updates**. It is recommended to use the [Require from Roblox](#require-from-roblox) method. Only use this method if you are planning to **use a modified version of Shime**.

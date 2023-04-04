@@ -11,7 +11,6 @@ Shimmer is a class required from the Shime module that allows you to easily crea
 ## [Getting Started](Getting-Started)
 
 * [Installation](Getting-Started#installation)
-  * [Require from Roblox](Getting-Started#require-from-roblox)
   * [Install from Roblox](Getting-Started#install-from-roblox)
   * [Install from GitHub](Getting-Started#install-from-github)
 * [Usage](Getting-Started#usage)

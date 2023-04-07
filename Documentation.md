@@ -16,9 +16,7 @@ Documentation for the Shime module. Shime is a class that allows you to create a
 
 | Property | Details |
 | --- | --- |
-| IsCompleted: [`boolean`](https://create.roblox.com/docs/scripting/luau/booleans) | This read-only property will return true when the `Shimmer` has completed. |
-| IsPaused: [`boolean`](https://create.roblox.com/docs/scripting/luau/booleans) | This read-only property will return true when the `Shimmer` is not playing. |
-| IsPlaying: [`boolean`](https://create.roblox.com/docs/scripting/luau/booleans) | This read-only property will return true when the `Shimmer` is playing. |
+| PlaybackState: [`Enum.PlaybackState`](https://create.roblox.com/docs/reference/engine/enums/PlaybackState) | This read-only property will return [`Enum.PlaybackState`](https://create.roblox.com/docs/reference/engine/enums/PlaybackState). |
 
 ### Methods
 
@@ -54,23 +52,23 @@ Creates a new `Shimmer` from the provided parameters.
 
 ## Properties
 
-### IsCompleted
+### PlaybackState
 
-This read-only property will return true when the `Shimmer` has completed.
+This read-only property will return [`Enum.PlaybackState`](https://create.roblox.com/docs/reference/engine/enums/PlaybackState).
 
-This property can only be true when [`Shimmer.IsPlaying`](#isplaying) is false.
+This property is updated when the playback of the Shimmer is updated. This can be caused by a method changing the Shimmer, the Shimmer finishing, etc.
 
-As IsCompleted is read only it can not be used to stop the Shimmer, [`Shimmer.Stop()`](#stop) must be used instead.
+As PlaybackState is read only it can not be used to change the playback of the Shimmer.
 
 #### Code Samples
 
-This code sample contains demonstrates when the Shimmer.IsPlaying and Shimmer.IsPaused properties will be true or false.
+This code sample contains demonstrates when the Shimmer.PlaybackState property is updated and how to utilize it.
 
-A shimmer is created and played. Every 1 second the shimmer is paused then played again. The IsPlaying and IsPaused properties are then printed to the output.
+A shimmer is created and played. Every 1 second the shimmer is paused then played again. The PlaybackState property is then printed to the output.
 
 ```lua
 -- Require the Shime module
-local Shime = require(12958292783)
+local Shime = require(game.ReplicatedStorage.Shime)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -79,88 +77,14 @@ shimmer:Play()
 -- Loop shimmers play and pause every 1 second
 while true do
 	task.wait(1)
-	if shimmer.IsPlaying then
-		-- Pause the shimmer and print IsPaused
+	if shimmer.PlaybackState == Enum.PlaybackState.Playing then
+		-- Pause the shimmer and print PlaybackState
 		shimmer:Pause()
-		print("shimmer.IsPaused: " .. tostring(shimmer.IsPaused))
-	elseif shimmer.IsPaused then
-		-- Play the shimmer and print IsPlaying
+		print("shimmer.PlaybackState: " .. tostring(shimmer.PlaybackState))
+	elseif shimmer.PlaybackState == Enum.PlaybackState.== Enum.PlaybackState.Playing then
+		-- Play the shimmer and print PlaybackState
 		shimmer:Play()
-		print("shimmer.IsPlaying: " .. tostring(shimmer.IsPlaying))
-	end
-end
-```
-
-### IsPaused
-
-This read-only property will return true when the `Shimmer` is not playing.
-
-This property can only be true when [`Shimmer.IsPlaying`](#isplaying) is false.
-
-As IsPaused is read only it can not be used to pause the Shimmer, [`Shimmer.Pause()`](#pause) must be used instead.
-
-#### Code Samples
-
-This code sample contains demonstrates when the Shimmer.IsPlaying and Shimmer.IsPaused properties will be true or false.
-
-A shimmer is created and played. Every 1 second the shimmer is paused then played again. The IsPlaying and IsPaused properties are then printed to the output.
-
-```lua
--- Require the Shime module
-local Shime = require(12958292783)
-
--- Create a new Shimmer and play it
-local shimmer = Shime.new(script.Parent)
-shimmer:Play()
-
--- Loop shimmers play and pause every 1 second
-while true do
-	task.wait(1)
-	if shimmer.IsPlaying then
-		-- Pause the shimmer and print IsPaused
-		shimmer:Pause()
-		print("shimmer.IsPaused: " .. tostring(shimmer.IsPaused))
-	elseif shimmer.IsPaused then
-		-- Play the shimmer and print IsPlaying
-		shimmer:Play()
-		print("shimmer.IsPlaying: " .. tostring(shimmer.IsPlaying))
-	end
-end
-```
-
-### IsPlaying
-
-This read-only property will return true when the `Shimmer` is playing.
-
-This property can only be true when [`Shimmer.IsPaused`](#ispaused) is false.
-
-As IsPlaying is read only it can not be used to play the Shimmer, [`Shimmer.Play()`](#play) must be used instead.
-
-#### Code Samples
-
-This code sample contains demonstrates when the Shimmer.IsPlaying and Shimmer.IsPaused properties will be true or false.
-
-A shimmer is created and played. Every 1 second the shimmer is paused then played again. The IsPlaying and IsPaused properties are then printed to the output.
-
-```lua
--- Require the Shime module
-local Shime = require(12958292783)
-
--- Create a new Shimmer and play it
-local shimmer = Shime.new(script.Parent)
-shimmer:Play()
-
--- Loop shimmers play and pause every 1 second
-while true do
-	task.wait(1)
-	if shimmer.IsPlaying then
-		-- Pause the shimmer and print IsPaused
-		shimmer:Pause()
-		print("shimmer.IsPaused: " .. tostring(shimmer.IsPaused))
-	elseif shimmer.IsPaused then
-		-- Play the shimmer and print IsPlaying
-		shimmer:Play()
-		print("shimmer.IsPlaying: " .. tostring(shimmer.IsPlaying))
+		print("shimmer.PlaybackState: " .. tostring(shimmer.PlaybackState))
 	end
 end
 ```
@@ -169,7 +93,7 @@ end
 
 ### Stop
 
-Stops the `Shimmer`. Sets [`Shimmer.IsPlaying`](#isplaying) to false.
+Stops the `Shimmer`. Sets [`Shimmer.PlaybackState`](#playbackstate) to [`Enum.PlaybackState.Cancelled`](https://create.roblox.com/docs/reference/engine/enums/PlaybackState).
 
 #### Returns
 
@@ -183,7 +107,7 @@ This sample gives a simple demonstration of what each of the Shimmer functions (
 
 ```lua
 -- Require the Shime module
-local Shime = require(12958292783)
+local Shime = require(game.ReplicatedStorage.Shime)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -202,7 +126,7 @@ end)
 
 ### Pause
 
-Pauses the `Shimmer`. Sets [`Shimmer.IsPlaying`](#isplaying) to false.
+Pauses the `Shimmer`. Sets [`Shimmer.PlaybackState`](#playbackstate) to [`Enum.PlaybackState.Paused`](https://create.roblox.com/docs/reference/engine/enums/PlaybackState).
 
 #### Returns
 
@@ -216,7 +140,7 @@ This sample gives a simple demonstration of what each of the Shimmer functions (
 
 ```lua
 -- Require the Shime module
-local Shime = require(12958292783)
+local Shime = require(game.ReplicatedStorage.Shime)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -235,7 +159,7 @@ end)
 
 ### Play
 
-Plays the `Shimmer`. Sets [`Shimmer.IsPlaying`](#isplaying) to true.
+Plays the `Shimmer`. Sets [`Shimmer.PlaybackState`](#playbackstate) to [`Enum.PlaybackState.Playing`](https://create.roblox.com/docs/reference/engine/enums/PlaybackState).
 
 #### Returns
 
@@ -249,7 +173,7 @@ This sample gives a simple demonstration of what each of the Shimmer functions (
 
 ```lua
 -- Require the Shime module
-local Shime = require(12958292783)
+local Shime = require(game.ReplicatedStorage.Shime)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)

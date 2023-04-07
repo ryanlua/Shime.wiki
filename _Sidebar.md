@@ -18,6 +18,7 @@ Shimmer is a class required from the Shime module that allows you to easily crea
   * [Creating a Shimmer with a Custom Animation](Getting-Started#creating-a-shimmer-with-a-custom-animation)
   * [Pausing & Stopping a Shimmer](Getting-Started#pausing--stopping-a-shimmer)
   * [Reading Shimmer Properties](Getting-Started#reading-shimmer-properties)
+  * [Creating a Shimmer with a Custom Frame and Gradient](Getting-Started#creating-a-shimmer-with-a-custom-frame-and-gradient)
 
 ## [Documentation](Documentation)
 
@@ -28,10 +29,10 @@ Shimmer is a class required from the Shime module that allows you to easily crea
 * [Constructors](Documentation#constructors-1)
   * [new](Documentation#new)
 * [Properties](Documentation#properties-1)
-  * [IsCompleted](Documentation#iscompleted)
-  * [IsPaused](Documentation#ispaused)
-  * [IsPlaying](Documentation#isplaying)
+  * [PlaybackState](Documentation#playbackstate)
 * [Methods](Documentation#methods-1)
+  * [GetFrame](Documentation#getframe)
+  * [GetPlaybackState](Documentation#getplaybackstate)
   * [Stop](Documentation#stop)
   * [Pause](Documentation#pause)
   * [Play](Documentation#play)

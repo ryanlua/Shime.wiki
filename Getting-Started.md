@@ -8,7 +8,7 @@ Shime is simple and straightforward, you will need the require Shime's module sc
 
 > **Warning** This installation method will **not allow for automatic updates** including **security updates**. It is recommended to use the [Require from Roblox](#require-from-roblox) method. Only use this method if you are planning to **use a modified version of Shime**.
 
-1. Get the Shime module from the [Creator Marketplace](https://create.roblox.com/marketplace/asset/12958292783).
+1. Get the Shime module from the [Creator Marketplace](https://create.roblox.com/marketplace/asset/game.ReplicatedStorage.Shime).
 
 ![CreatorMarketplace](https://user-images.githubusercontent.com/80087248/229268039-d930cc19-db3d-41af-a989-ba9adca83c98.png)
 
@@ -68,7 +68,7 @@ To create a Shimmer, you need to create a new `Shimmer` object. You can do this 
 
 ```lua
 -- Require the Shime module
-local Shime = require(12958292783)
+local Shime = require(game.ReplicatedStorage.Shime)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -81,7 +81,7 @@ Shime allows you to create a Shimmer with a custom animation using the [`Shimmer
 
 ```lua
 -- Require the Shime module
-local Shime = require(12958292783)
+local Shime = require(game.ReplicatedStorage.Shime)
 
 local time = 1 -- Time for shimmer animation
 local style = Enum.EasingStyle.Linear -- Easing style for shimmer animation
@@ -101,7 +101,7 @@ To pause a Shimmer, you need to call the [`Shimmer.Pause()`](Documentation#pause
 
 ```lua
 -- Require the Shime module
-local Shime = require(12958292783)
+local Shime = require(game.ReplicatedStorage.Shime)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -120,11 +120,11 @@ end)
 
 ### Reading Shimmer Properties
 
-Shimmer has a few properties that you can use to get information about the Shimmer mostly related to the Shimmer's state. The below script will create a new Shimmer object and store it in a variable called `shimmer` and add it to the `script.Parent` then play it. Every 1 second the `shimmer` is paused then played again. The IsPlaying and IsPaused properties are then printed to the output.
+Shimmer has a few properties that you can use to get information about the Shimmer mostly related to the Shimmer's state. The below script will create a new Shimmer object and store it in a variable called `shimmer` and add it to the `script.Parent` then play it. Every 1 second the `shimmer` is paused then played again. The PlaybackState property is then printed to the output.
 
 ```lua
 -- Require the Shime module
-local Shime = require(12958292783)
+local Shime = require(game.ReplicatedStorage.Shime)
 
 -- Create a new Shimmer and play it
 local shimmer = Shime.new(script.Parent)
@@ -133,14 +133,42 @@ shimmer:Play()
 -- Loop shimmers play and pause every 1 second
 while true do
 	task.wait(1)
-	if shimmer.IsPlaying then
-		-- Pause the shimmer and print IsPaused
+	if shimmer.PlaybackState == Enum.PlaybackState.Playing then
+		-- Pause the shimmer and print PlaybackState
 		shimmer:Pause()
-		print("shimmer.IsPaused: " .. tostring(shimmer.IsPaused))
-	elseif shimmer.IsPaused then
-		-- Play the shimmer and print IsPlaying
+		print("shimmer.PlaybackState: " .. tostring(shimmer.PlaybackState))
+	elseif shimmer.PlaybackState == Enum.PlaybackState.== Enum.PlaybackState.Playing then
+		-- Play the shimmer and print PlaybackState
 		shimmer:Play()
-		print("shimmer.IsPlaying: " .. tostring(shimmer.IsPlaying))
+		print("shimmer.PlaybackState: " .. tostring(shimmer.PlaybackState))
 	end
 end
+```
+
+### Creating a Shimmer with a Custom Frame and Gradient
+
+Shimmer can be customized using the [`Shimmer.GetFrame()`](Documentation#getframe) and [`Shimmer.GetGradient()`](Documentation#getgradient) functions. The below script will create a new Shimmer object and store it in a variable called `shimmer` and add it to the `script.Parent` then play it. The Shimmer will use a custom frame and gradient.
+
+```lua
+-- Require the Shime module
+local Shime = require(game.ReplicatedStorage.Shime)
+
+-- Create a new Shimmer and play it
+local shimmer = Shime.new(script.Parent)
+shimmer:Play()
+
+-- Get the Shimmer's frame and set it's properties
+local frame = shimmer:GetFrame()
+frame.Size = UDim2.new(0.5, 0, 1, 0)
+frame.Position = UDim2.new(0, 0, 0, 0)
+frame.AnchorPoint = Vector2.new(0, 0)
+
+-- Get the Shimmer's gradient and set it's properties
+local gradient = shimmer:GetGradient()
+gradient.Rotation = 90
+gradient.Transparency = NumberSequence.new({
+	NumberSequenceKeypoint.new(0, 0),
+	NumberSequenceKeypoint.new(0.5, 0.5),
+	NumberSequenceKeypoint.new(1, 0)
+})
 ```

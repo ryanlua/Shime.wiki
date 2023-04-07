@@ -20,6 +20,14 @@ Documentation for the Shime module. Shime is a class that allows you to create a
 
 ### Methods
 
+| GetFrame(): [`Frame`](https://create.roblox.com/docs/reference/engine/classes/Frame) |
+| :--- |
+| The GetFrame function returns the [`Frame`](https://create.roblox.com/docs/reference/engine/classes/Frame) that is used to create the shimmer effect. This frame can be customized after the shimmer is created.|
+
+| GetGradient(): [`UIGradient`](https://create.roblox.com/docs/reference/engine/classes/UIGradient) |
+| :--- |
+| The GetGradient function returns the [`UIGradient`](https://create.roblox.com/docs/reference/engine/classes/UIGradient) that is used to create the shimmer effect. This gradient can be customized after the shimmer is created. |
+
 | Stop(): `void` |
 | :--- |
 | The Stop function halts `Shimmer`. If [`Shimmer:Play()`](#play) is called again the `Shimmer` will resume interpolating towards their destination but take the full length of the time to do so. |
@@ -90,6 +98,64 @@ end
 ```
 
 ## Methods
+
+### GetFrame
+
+The GetFrame function returns the [`Frame`](https://create.roblox.com/docs/reference/engine/classes/Frame) that is used to create the shimmer effect. This frame can be customized after the shimmer is created.
+
+#### Returns
+
+```lua
+Frame
+```
+
+#### Code Samples
+
+This code sample contains demonstrates how to customize the [`Frame`](https://create.roblox.com/docs/reference/engine/classes/Frame) that is used to create the shimmer effect.
+
+A shimmer is created and played. The [`Frame`](https://create.roblox.com/docs/reference/engine/classes/Frame) that is used to create the shimmer effect is then customized.
+
+```lua
+-- Require the Shime module
+local Shime = require(game.ReplicatedStorage.Shime)
+
+-- Create a new Shimmer and play it
+local shimmer = Shime.new(script.Parent)
+shimmer:Play()
+
+-- Customize the Frame that creates the shimmer effect
+local shimmerFrame = shimmer:GetFrame()
+shimmerFrame.BackgroundTransparency = 0.5
+```
+
+### GetGradient
+
+The GetGradient function returns the [`UIGradient`](https://create.roblox.com/docs/reference/engine/classes/UIGradient) that is used to create the shimmer effect. This gradient can be customized after the shimmer is created.
+
+#### Returns
+
+```lua
+UIGradient
+```
+
+#### Code Samples
+
+This code sample contains demonstrates how to customize the [`UIGradient`](https://create.roblox.com/docs/reference/engine/classes/UIGradient) that is used to create the shimmer effect.
+
+A shimmer is created and played. The [`UIGradient`](https://create.roblox.com/docs/reference/engine/classes/UIGradient) that is used to create the shimmer effect is then customized.
+
+```lua
+-- Require the Shime module
+local Shime = require(game.ReplicatedStorage.Shime)
+
+-- Create a new Shimmer and play it
+local shimmer = Shime.new(script.Parent)
+shimmer:Play()
+
+-- Customize the UIGradient that creates the shimmer effect
+local shimmerGradient = shimmer:GetGradient()
+shimmerGradient.Rotation = 90
+```
 
 ### Stop
 

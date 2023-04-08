@@ -15,7 +15,7 @@ Documentation for the Shime module. Shime is a class that allows you to create a
 ### Properties
 
 | Property | Details |
-| --- | --- |
+| :--- | :--- |
 | PlaybackState: [`Enum.PlaybackState`](https://create.roblox.com/docs/reference/engine/enums/PlaybackState) | This read-only property will return [`Enum.PlaybackState`](https://create.roblox.com/docs/reference/engine/enums/PlaybackState). |
 
 ### Methods

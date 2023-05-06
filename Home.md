@@ -10,9 +10,7 @@ Welcome to the Shime wiki! Shimmer is a class required from the Shime module tha
 
 ## What is Shime and Shimmer?
 
-**Shime** is a module that allows you to easily create a shimmer effect on any GuiObject. Shime is used to create a **Shimmer** class that can be used to create a shimmer effect on any GuiObject.
-
-Shimmer may also be used to describe the Roblox's CoreGui Shimmer module.
+**Shime** allows you to easily create a shimmer effect on any GuiObject on Roblox.
 
 ## Why should I use Shime?
 

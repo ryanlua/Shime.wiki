@@ -10,7 +10,11 @@ Welcome to the Shime wiki! Shimmer is a class required from the Shime module tha
 
 ## What is Shime and Shimmer?
 
-**Shime** allows you to easily create a shimmer effect on any GuiObject on Roblox.
+**Shime** allows you to easily create a shimmer effect on any GuiObject on Roblox like the example below.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/80087248/229268404-127c8838-46b3-42cd-af84-a6e06a1e136e.gif" width="400" />
+</p>
 
 ## Why should I use Shime?
 
@@ -22,6 +26,6 @@ Shimmer from Roblox is locked to only CoreGui meaning that normal script can't a
 
 To use Shime, you can visit the [Usage](Usage) page to learn how to install Shime. It contains a guide on how to install Shime from GitHub or Roblox and how to use Shime in your scripts. You can also visit the [Documentation](Documentation) page to learn more about the Shime and it's constructors, methods, and properties.
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/80087248/229268404-127c8838-46b3-42cd-af84-a6e06a1e136e.gif" width="400" />
-</p>
+## Getting Started
+
+You can get started by clicking the links in the sidebar.

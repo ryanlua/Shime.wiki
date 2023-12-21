@@ -8,7 +8,7 @@ Shime is simple and straightforward, you will need the require Shime's module sc
 
 > **Warning** This installation method will **not allow for automatic updates** including **security updates**. It is recommended to use the [Require from Roblox](#require-from-roblox) method. Only use this method if you are planning to **use a modified version of Shime**.
 
-1. Get the Shime module from the [Creator Marketplace](https://create.roblox.com/marketplace/asset/game.ReplicatedStorage.Shime).
+1. Get the Shime module from the [Creator Marketplace](https://create.roblox.com/marketplace/asset/12959615382).
 
 ![CreatorMarketplace](https://user-images.githubusercontent.com/80087248/229268039-d930cc19-db3d-41af-a989-ba9adca83c98.png)
 

@@ -24,7 +24,7 @@ Shimmer from Roblox is locked to only CoreGui meaning that normal script can't a
 
 ## How do I use Shime?
 
-To use Shime, you can visit the [Usage](Usage) page to learn how to install Shime. It contains a guide on how to install Shime from GitHub or Roblox and how to use Shime in your scripts. You can also visit the [Documentation](Documentation) page to learn more about the Shime and it's constructors, methods, and properties.
+To use Shime, you can visit the [Usage](https://github.com/RyanLua/Shime/wiki/Getting-Started#usage) page to learn how to install Shime. It contains a guide on how to install Shime from GitHub or Roblox and how to use Shime in your scripts. You can also visit the [Documentation](https://github.com/RyanLua/Shime/wiki/Documentation) page to learn more about the Shime and it's constructors, methods, and properties.
 
 ## Getting Started
 
